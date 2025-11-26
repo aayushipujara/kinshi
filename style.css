@@ -1,0 +1,114 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fff0f5;
+}
+header {
+  background: #ef0692;
+  color: white;
+  padding: 1em;
+  text-align: center;
+}
+h3{
+  color: white;
+}
+nav a {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+}
+.hero {
+  text-align: center;
+  padding: 50px;
+}
+.btn {
+  background: #ef0692;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+}
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+.product-card {
+  background: white;
+  padding: 10px;
+  border: 1px solid #ccc;
+  width: 200px;
+}
+.product-card img {
+  width: 100%;
+  height: auto;
+}
+footer {
+  background: #ef0692;
+  color: white;
+  text-align: center;
+  padding: 1em;
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+}
+   body { margin: 0; font-family: Arial, sans-serif; background: #fff8f0; color: #333; }
+    header { background: #ef0692; color: white; padding: 15px 30px; text-align: center; }
+    nav a { color: white; text-decoration: none; margin: 0 15px; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    .section { padding: 40px 20px; text-align: center; }
+    .contact-box { max-width: 700px; margin: auto; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+    form input, form textarea, form button { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ccc; border-radius: 8px; font-size: 1em; }
+    form button { background: #ef0692; color: white; border: none; cursor: pointer; font-weight: bold; }
+    form button:hover { background: #ef0692; }
+    .info { margin-top: 25px; text-align: left; }
+    .info h3 { color: #ef0692; margin-bottom: 5px; }
+    .info p { margin: 5px 0; }
+    footer { background: #ef0692; color: white; text-align: center; padding: 15px; margin-top: 30px; }
+/* Scoped login page layout — apply only on the login page by adding class="login-page" to <body> */
+.login-page {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: calc(100vh - 120px); /* leave space for header/footer */
+      padding-top: 40px; /* separate from header */
+      padding-bottom: 40px; /* avoid overlap with footer */
+    }
+    .login-box {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      width: 300px;
+    }
+    .login-box h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .login-box input {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    .login-box button {
+      width: 100%;
+      padding: 10px;
+      background: #ef0692;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .login-box button:hover {
+      background: #ef0692;
+    }
+    .message {
+      text-align: center;
+      margin-top: 10px;
+      color: red;
+    }

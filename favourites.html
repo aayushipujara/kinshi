@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Kinshi - Favourites</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Kinshi</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="cart.html">Cart</a>
+      <a href="favourites.html">Favourites</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="login.html">Login In</a>
+    </nav>
+  </header>
+  <main>
+    <h2>Your Favourites</h2>
+    <ul id="fav-list"></ul>
+    <div class="product-card">
+        <img src="serum.jpeg" alt="Face Serum" />
+        <h3>Hydrating Face Serum</h3>
+        <p>₹799</p>
+        <button onclick="addToCart('Face Serum')">Add to Cart</button>
+        <button onclick="addToFav('Face Serum')">❤️</button>
+      </div>
+      <div class="product-card">
+        <img src="cherry lipstick.jpg" alt="Cherry Lipstick" />
+        <h3>Cherry Lipstick</h3>
+        <p>₹499</p>
+        <button onclick="addToCart('Cherry Lipstick')">Add to Cart</button>
+        <button onclick="addToFav('Cherry Lipstick')">❤️</button>
+      </div>
+      <div class="product-card">
+        <img src="moisturizer.jpg" alt="Moisturizer" />
+        <h3>Moisturizer</h3>
+        <p>₹549</p>
+        <button onclick="addToCart('Moisturizer')">Add to Cart</button>
+        <button onclick="addToFav('Moisturizer')">❤️</button>
+      </div>
+      <div class="product-card">
+        <img src="lipgloss.jpeg" alt="Bloody red Lipgloss" />
+        <h3>Bloody red Lipgloss</h3>
+        <p>₹349</p>
+        <button onclick="addToCart('Bloody red Lipgloss')">Add to Cart</button>
+        <button onclick="addToFav('Bloody red Lipgloss')">❤️</button>
+      </div>
+  </main>
+
+  <footer> 
+    &copy; 2025 Kinshi | All Rights Reserved
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
